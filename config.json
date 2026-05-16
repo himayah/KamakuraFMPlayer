@@ -1,0 +1,7 @@
+{
+  "url": "https://www.jcbasimul.com/kamakurafm/rawplayer",
+  "play_button_selector": "button.MuiIconButton-root",
+  "check_interval_sec": 10,
+  "restart_delay_sec": 5,
+  "headless": true
+}
